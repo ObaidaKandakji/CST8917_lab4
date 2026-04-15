@@ -1,0 +1,14 @@
+.venv/
+.python_packages/
+__pycache__/
+*.pyc
+dist/
+build/
+*.zip
+local.settings.json
+run-local.sh
+test.txt
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
